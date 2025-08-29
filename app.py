@@ -79,6 +79,7 @@ if submitted:
 
     # Display result
     if prediction[0] == 1:
-        st.error("🚨 The model predicts this customer will CHURN.")
+        st.error("The model predicts this customer will CHURN.")
     else:
-        st.success("✅ The model predicts this customer will NOT churn.")
+        st.success("The model predicts this customer will NOT churn.")
+
